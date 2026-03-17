@@ -56,7 +56,7 @@ export default function ExamScheduling() {
   if (currentStep >= 0 && currentStep < RESULT.steps.length) {
     const s = RESULT.steps[currentStep];
     const coloredNeighbors = ADJ[s.vertex].filter((u) => displayColors[u] !== -1 || RESULT.steps.findIndex(st => st.vertex === u) < currentStep);
-
+    console.log(coloredNeighbors);
     stepContent = (
       <>
         <p>
